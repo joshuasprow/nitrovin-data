@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "data_month": "2026_11",
-  "bytes": 61592816,
-  "blake3": "dd565ff9a1878af2366b1d5e8e26efc1684cb969ceb23abd7bc274373006af19",
-  "strings": 276911,
+  "data_month": "2026_12",
+  "bytes": 61757536,
+  "blake3": "dc599ed25149830443bdce92347f177912a1bf85c4f8cc8614fb98fff1d5c8d8",
+  "strings": 278230,
   "rows": {
     "conversion": 6,
     "defaultvalue": 186,
@@ -11,30 +11,30 @@
     "enginemodel": 346,
     "enginemodelpattern": 2510,
     "errorcode": 15,
-    "lookup": 70658,
-    "make_model": 32444,
-    "pattern": 1685489,
-    "vehiclespecpattern": 232703,
-    "vehiclespecschema": 6639,
-    "vehiclespecschema_model": 7531,
-    "vehiclespecschema_year": 12367,
+    "lookup": 70985,
+    "make_model": 32645,
+    "pattern": 1690007,
+    "vehiclespecpattern": 232838,
+    "vehiclespecschema": 6657,
+    "vehiclespecschema_model": 7550,
+    "vehiclespecschema_year": 12385,
     "vinexception": 18806,
-    "vinschema": 25374,
-    "vspecschemapattern": 17774,
-    "wmi": 13048,
-    "wmi_make": 14237,
-    "wmi_vinschema": 41885
+    "vinschema": 25447,
+    "vspecschemapattern": 17793,
+    "wmi": 13074,
+    "wmi_make": 14287,
+    "wmi_vinschema": 41959
   },
   "dump": {
-    "url": "https://vpic.nhtsa.dot.gov/downloads/vPICList_lite_2026_11.custom.zip",
-    "bytes": 70331920,
-    "sha256": "9a1deb13f952c673a813b639bae9be92e7881cd4afdc8f274332d8cf3cd49f61"
+    "url": "https://vpic.nhtsa.dot.gov/downloads/vPICList_lite_2026_12.custom.zip",
+    "bytes": 71390101,
+    "sha256": "36a55a681013c95c51b2f8d5fececd9a3ac74c4df5b184d6aedd9b7622dc73c8"
   },
   "collate": "C",
   "ctype": "en_US.utf8",
   "importer": {
     "module": "github.com/joshuasprow/nitrovin",
     "package": "cmd/nitrovin-import",
-    "commit": "bd77339621bd85d04d6a5939e794de7c1b2b303b"
+    "commit": "e54db226679e6859b0616a7e33f4666166b8f979"
   }
 }

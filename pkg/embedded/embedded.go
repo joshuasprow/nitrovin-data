@@ -17,11 +17,11 @@ import (
 )
 
 // Month is the embedded artifact's data month, YYYY_MM.
-const Month = "2026_11"
+const Month = "2026_12"
 
 // BLAKE3 is the embedded artifact's hash in hex, as its header records it
 // and artifact.Artifact.Hash returns it.
-const BLAKE3 = "dd565ff9a1878af2366b1d5e8e26efc1684cb969ceb23abd7bc274373006af19"
+const BLAKE3 = "dc599ed25149830443bdce92347f177912a1bf85c4f8cc8614fb98fff1d5c8d8"
 
 // data is a string so that its bytes are read-only data in the binary: a
 // write through Artifact faults instead of corrupting every decoder.
